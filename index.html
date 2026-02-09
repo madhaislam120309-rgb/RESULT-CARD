@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Result Card</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #f2f4f7;
+        padding: 15px;
+        margin: 0;
+    }
+
+    .result-card {
+        max-width: 500px;
+        width: 100%;
+        background: #ffffff;
+        margin: auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        padding: 20px;
+    }
+
+    .school-name {
+        text-align: center;
+        font-size: 22px;
+        font-weight: bold;
+        color: #2c3e50;
+    }
+
+    .exam-title {
+        text-align: center;
+        font-size: 14px;
+        margin-bottom: 15px;
+        color: #555;
+    }
+
+    .student-info {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    .student-info div {
+        margin-bottom: 6px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+    }
+
+    th, td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: center;
+    }
+
+    th {
+        background-color: #f0f0f0;
+    }
+
+    .summary {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .summary div {
+        margin-bottom: 6px;
+    }
+
+    .status {
+        text-align: center;
+        font-size: 16px;
+        font-weight: bold;
+        margin-top: 15px;
+        padding: 10px;
+        border-radius: 5px;
+        background-color: #d4edda;
+        color: #155724;
+    }
+
+    .footer {
+        text-align: center;
+        font-size: 12px;
+        margin-top: 20px;
+        color: #777;
+    }
+
+    @media (max-width: 480px) {
+        .school-name {
+            font-size: 18px;
+        }
+
+        .exam-title {
+            font-size: 13px;
+        }
+
+        table, th, td {
+            font-size: 12px;
+            padding: 6px;
+        }
+
+        .status {
+            font-size: 14px;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="result-card">
+    <div class="school-name">ABC School</div>
+    <div class="exam-title">Annual Examination Result 2025</div>
+
+    <div class="student-info">
+        <div><strong>Student Name:</strong> Romaisa</div>
+        <div><strong>Class:</strong> 5-A</div>
+        <div><strong>Roll No:</strong> 12</div>
+        <div><strong>Father's Name:</strong>Ahmad</div>
+    </div>
+
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Max</th>
+            <th>Marks</th>
+        </tr>
+        <tr><td>English</td><td>100</td><td>85</td></tr>
+        <tr><td>Maths</td><td>100</td><td>90</td></tr>
+        <tr><td>Science</td><td>100</td><td>88</td></tr>
+        <tr><td>Social</td><td>100</td><td>80</td></tr>
+        <tr><td>Hindi</td><td>100</td><td>92</td></tr>
+    </table>
+
+    <div class="summary">
+        <div><strong>Total:</strong> 435 / 500</div>
+        <div><strong>Percentage:</strong> 87%</div>
+        <div><strong>Grade:</strong> A</div>
+    </div>
+
+    <div class="status">PASS</div>
+
+    <div class="footer">
+        Computer Generated Result Card
+    </div>
+</div>
+
+</body>
+</html>
